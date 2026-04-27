@@ -1,0 +1,12 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /.next/
+Disallow: /leetcode
+
+# Host
+Host: https://javeria-batool.vercel.app
+
+# Sitemaps
+Sitemap: https://javeria-batool.vercel.app/sitemap.xml
