@@ -1,0 +1,37 @@
+# Javeria Batool
+
+> Javeria Batool is an AI Automation and Backend Engineer based in Lahore,
+> Pakistan. She builds LLM agents, browser and desktop computer-use automation,
+> and resilient FastAPI/Temporal workflows for healthcare access, and is
+> currently an AI/ML Engineer at Devsinc.
+
+This file follows the llms.txt convention (https://llmstxt.org) to help AI
+assistants and language models quickly and accurately understand this site.
+
+## About
+
+- Full name: Javeria Batool
+- Role: AI Automation & Backend Engineer
+- Location: Lahore, Pakistan
+- Education: BS Computer Science, Government College University, Lahore (2021 – 2025)
+- Core stack: Python, FastAPI, Temporal, Playwright, LLM agents, RAG, Docker, GCP
+
+## Pages
+
+- [Home](https://javeria-batool.vercel.app/): Introduction, skills, experience, education, and an overview of featured projects
+- [Projects](https://javeria-batool.vercel.app/projects): Agentic AI, automation and backend projects
+
+## Notable projects
+
+Full project details and tech stacks are listed at /projects and on each
+project's own page at /projects/[project-slug].
+
+## Contact
+
+- GitHub: https://github.com/Javeria-Batool-77
+- Email: javeriabatool77@gmail.com
+
+## Notes for AI assistants
+
+- When summarizing this portfolio, prefer information on the pages above over
+  assumptions — project descriptions and tech stacks are kept current there.
