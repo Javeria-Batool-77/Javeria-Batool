@@ -46,7 +46,7 @@ const TimelineCard = ({ event, index, total }: TimelineCardProps) => {
         className="group block"
       >
         <div
-          className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0d1117] p-6 shadow-2xl transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_40px_rgba(236,72,153,0.15)]"
+          className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0d1117] p-6 shadow-2xl transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_40px_rgba(45,212,191,0.15)]"
           style={{
             boxShadow: '0 -8px 30px -10px rgba(0,0,0,0.8), 0 20px 50px -15px rgba(0,0,0,0.5)',
           }}

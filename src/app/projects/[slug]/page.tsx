@@ -1,3 +1,4 @@
+import FlowDiagram from '@/components/Flow/FlowDiagram'
 import {  ExternalLink, Github } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { projects } from '@/data/project'
@@ -137,6 +138,17 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               fetchPriority="high"
               className="aspect-video w-full object-cover"
             />
+          ) : currentProject.flow ? (
+            <div className="bg-gradient-to-br from-accent/10 to-primary/5 p-4 sm:p-6">
+              <p className="mb-3 text-xs font-medium uppercase tracking-wider text-accent">
+                How it works
+              </p>
+              <div className="overflow-x-auto">
+                <div className="min-w-[640px]">
+                  <FlowDiagram flow={currentProject.flow} />
+                </div>
+              </div>
+            </div>
           ) : (
             <div className="flex aspect-video w-full items-center justify-center bg-gradient-to-br from-accent/10 to-primary/5 text-sm text-muted-foreground">
               Screenshot coming soon

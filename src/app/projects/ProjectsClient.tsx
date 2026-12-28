@@ -1,5 +1,6 @@
 'use client'
 
+import FlowDiagram from '@/components/Flow/FlowDiagram'
 import { Fragment, useMemo, useState } from 'react'
 import { Code2, Filter, ImageOff, Search, X } from 'lucide-react'
 import { projects } from '@/data/project'
@@ -140,7 +141,7 @@ const ProjectsClient = () => {
             <Fragment key={project.title}>
               <Link
                 href={`/projects/${projectSlug(project.title)}`}
-                className="group overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_40px_rgba(236,72,153,0.1)]"
+                className="group overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_40px_rgba(45,212,191,0.12)]"
                 style={{ animationDelay: `${index * 50}ms` }}
               >
                 {/* Image */}
@@ -153,6 +154,10 @@ const ProjectsClient = () => {
                       decoding="async"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
+                  ) : project.flow ? (
+                    <div className="h-full w-full bg-gradient-to-br from-accent/10 to-primary/5 p-3 transition-transform duration-500 group-hover:scale-105">
+                      <FlowDiagram flow={project.flow} compact />
+                    </div>
                   ) : (
                     <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-accent/10 to-primary/5">
                       <ImageOff className="h-8 w-8 text-accent/40" />

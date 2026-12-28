@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Code2, ExternalLink, Github } from 'lucide-react'
+import FlowDiagram, { type ProjectFlow } from '@/components/Flow/FlowDiagram'
 import { Button } from '@/components/ui/button'
 
 export interface Project {
@@ -8,6 +9,7 @@ export interface Project {
   fullDescription: string
   // Optional until a real screenshot is added, see the comment in src/data/project.ts.
   imageUrl?: string
+  flow?: ProjectFlow
   techStack: string[]
   githubUrl?: string
   deployedUrl?: string
@@ -67,6 +69,10 @@ const ProjectCard = ({ project, index, isEven }: ProjectCardProps) => {
               alt={project.title}
               className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
+          ) : project.flow ? (
+            <div className="h-full w-full bg-gradient-to-br from-accent/10 to-primary/5 p-4 transition-transform duration-500 group-hover:scale-105">
+              <FlowDiagram flow={project.flow} compact />
+            </div>
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-accent/10 to-primary/5 text-muted-foreground">
               <Code2 className="h-10 w-10 text-accent/50" />
