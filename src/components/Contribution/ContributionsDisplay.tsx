@@ -1,6 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { Github, Code2, Flame,  Calendar } from 'lucide-react'
 
+interface ContributionDay {
+  contributionCount: number
+  date: string
+}
+
+type ContributionWeek = { contributionDays: ContributionDay[] }
+
 interface GitHubStats {
   totalContributions: number
   publicRepos: number
@@ -12,6 +19,7 @@ const DeveloperSection = () => {
   const [isVisible, setIsVisible] = useState(false)
   const [githubStats, setGithubStats] = useState<GitHubStats | null>(null)
   const [isLoadingGithub, setIsLoadingGithub] = useState(true)
+  const [weeks, setWeeks] = useState<ContributionWeek[]>([])
 
   const githubUsername = 'Javeria-Batool-77'
   
@@ -41,21 +49,18 @@ const DeveloperSection = () => {
         const userResponse = await fetch(`https://api.github.com/users/${githubUsername}`)
         const userData = await userResponse.json()
         
-        // Fetch contribution data from GitHub GraphQL API
-        const contributionResponse = await fetch('/api/contribution', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify({ username: githubUsername }),
-        })
-        
+        // Fetch the contribution calendar from our API route (GitHub GraphQL)
+        const contributionResponse = await fetch(
+          `/api/contribution?username=${githubUsername}`
+        )
+
         let totalContributions = 0
         if (contributionResponse.ok) {
           const contributionData = await contributionResponse.json()
-          totalContributions = contributionData.totalContributions || 0
+          totalContributions = contributionData.data?.totalContributions || 0
+          setWeeks(contributionData.data?.weeks || [])
         }
-        
+
         setGithubStats({
           totalContributions,
           publicRepos: userData.public_repos || 0,
@@ -135,18 +140,39 @@ const DeveloperSection = () => {
               </div>
 
               {/* GitHub Contribution Graph */}
-              <div className="rounded-2xl border border-white/10 bg-background/50 p-4 overflow-hidden flex-grow">
-                <img
-                  src={`https://ghchart.rshah.org/ec4899/${githubUsername}`}
-                  alt="GitHub Contribution Heatmap"
-                  className="w-full h-auto"
-                  onError={(e) => {
-                    // Try alternative heatmap service
-                    if (!e.currentTarget.src.includes('ssr-contributions-svg')) {
-                      e.currentTarget.src = `https://ssr-contributions-svg.vercel.app/_/${githubUsername}?chart=calendar&theme=dark&flatten=2`
-                    }
-                  }}
-                />
+              <div className="rounded-2xl border border-white/10 bg-background/50 p-4 overflow-x-auto flex-grow">
+                {weeks.length === 0 ? (
+                  <div className="flex h-24 items-center justify-center text-sm text-muted-foreground">
+                    {isLoadingGithub ? 'Loading activity...' : 'Activity unavailable right now'}
+                  </div>
+                ) : (
+                  <div className="flex min-w-max gap-[3px]">
+                    {weeks.map((week, wi) => (
+                      <div key={wi} className="flex flex-col gap-[3px]">
+                        {week.contributionDays.map((day) => {
+                          const c = day.contributionCount
+                          const shade =
+                            c === 0
+                              ? 'bg-white/[0.06]'
+                              : c <= 2
+                              ? 'bg-pink-500/30'
+                              : c <= 5
+                              ? 'bg-pink-500/55'
+                              : c <= 9
+                              ? 'bg-pink-500/80'
+                              : 'bg-pink-500'
+                          return (
+                            <div
+                              key={day.date}
+                              title={`${c} contribution${c === 1 ? '' : 's'} on ${day.date}`}
+                              className={`h-[11px] w-[11px] rounded-[2px] ${shade}`}
+                            />
+                          )
+                        })}
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
 
               {/* GitHub Stats */}
