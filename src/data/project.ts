@@ -4,6 +4,7 @@ export interface ProjectEntry {
   fullDescription: string
   techStack: string[]
   githubUrl?: string
+  backendUrl?: string
   deployedUrl?: string
   category: string
   imageUrl?: string
@@ -60,6 +61,7 @@ export const projects: ProjectEntry[] = [
     fullDescription:
       "An end-to-end MLOps pipeline in Python for 72-hour AQI forecasting in Lahore. An autoregressive XGBoost model (R² ≈ 0.91) serves continuous forecasts through a Flask API. Data fetching, feature engineering, and daily model retraining and versioning are automated with GitHub Actions CI/CD, with Hopsworks as the feature store and model registry for train/serve consistency, and live predictions are visualized in a Streamlit dashboard. Built during my internship at 10Pearls.",
     techStack: ["Python", "XGBoost", "Flask", "Hopsworks", "GitHub Actions", "Streamlit"],
+    githubUrl: "https://github.com/Javeria-Batool-77/aqi_analysis",
     category: "ml",
   },
   {
@@ -69,6 +71,7 @@ export const projects: ProjectEntry[] = [
     fullDescription:
       "A RAG chatbot that downloads a YouTube video's captions, chunks and embeds them with Gemini embeddings into a FAISS index, and answers questions using only what was said in the video — replying \"I don't know based on the video\" when the transcript doesn't cover it. Every answer cites the transcript passages it used, each linking to that exact moment in the video. It supports conversation memory, one-click summaries, many YouTube link formats, a caption-language picker, transcript and chat downloads, adjustable retrieval depth, and a per-video token and cost estimate, all in a Streamlit interface.",
     techStack: ["Python", "Streamlit", "Gemini", "FAISS", "RAG", "LangChain"],
+    githubUrl: "https://github.com/Javeria-Batool-77/youtube_transcript_chatbot",
     category: "ai",
   },
   {
@@ -78,6 +81,8 @@ export const projects: ProjectEntry[] = [
     fullDescription:
       "My final year project: a custom IPTV streaming app for Upcomes TV, a UK-based IPTV provider that relied on third-party apps requiring server-URL authentication and offered no brand identity or control over updates. The Flutter app lets users sign up, buy a subscription and pay in-app, then stream live channels, movies and TV shows with search and filters, favourites, continue-watching and watch history, and a profile and settings area. The FastAPI backend provides authentication with password recovery, content and Xtream-service integration, payments, search history and a content-similarity recommendation engine.",
     techStack: ["Flutter", "Dart", "Python", "FastAPI", "REST APIs", "Xtream API"],
+    githubUrl: "https://github.com/Javeria-Batool-77/upcomes_tv_app",
+    backendUrl: "https://github.com/Javeria-Batool-77/upcomes_tv_backend",
     category: "mobile",
   },
   {
@@ -87,6 +92,7 @@ export const projects: ProjectEntry[] = [
     fullDescription:
       "A real-time one-to-one messaging app built with Flutter for a Mobile Application Development course. Users sign in with Google, add contacts by email, and chat with text, emojis and photos from the gallery or camera. It supports editing and deleting sent messages, read receipts, online status and last-seen, chat search, saving received images, and profile management, backed by Firebase Authentication, Cloud Firestore and Cloud Storage.",
     techStack: ["Flutter", "Dart", "Firebase", "Cloud Firestore", "Google Sign-In"],
+    githubUrl: "https://github.com/Javeria-Batool-77/chatty_mobile_app",
     category: "mobile",
   },
   {
@@ -96,6 +102,7 @@ export const projects: ProjectEntry[] = [
     fullDescription:
       "A cross-platform Flutter app that converts amounts between currencies using live rates from the Open Exchange Rates API. It offers a USD-to-any converter and an any-to-any converter that routes through USD, fetches the rates and the full currency list at runtime, and navigates through a drawer menu. Android, iOS, web, Windows, macOS and Linux targets are all included.",
     techStack: ["Flutter", "Dart", "REST API", "Open Exchange Rates"],
+    githubUrl: "https://github.com/Javeria-Batool-77/currency_exchange_project",
     category: "mobile",
   },
   {
@@ -105,6 +112,7 @@ export const projects: ProjectEntry[] = [
     fullDescription:
       "A small Python NLP tool that reduces words to their root form — for example running to run — in English, Spanish, French and German, using NLTK's Porter stemmer for English and Snowball stemmers for the other languages. It runs from an interactive language menu or from the command line with custom input and output files, and has a pytest suite.",
     techStack: ["Python", "NLTK", "NLP", "pytest"],
+    githubUrl: "https://github.com/Javeria-Batool-77/porter_stemmer",
     category: "nlp",
   },
   {
@@ -114,6 +122,7 @@ export const projects: ProjectEntry[] = [
     fullDescription:
       "A lexical analyzer written in C++ that reads a source file and breaks it into keywords, identifiers, numbers, string and character literals, operators and punctuators, printing each token with its line and column. It rejects malformed numbers, flags unterminated strings as invalid, skips single-line and block comments, and builds with a Makefile.",
     techStack: ["C++", "Compilers", "Makefile"],
+    githubUrl: "https://github.com/Javeria-Batool-77/lexical_analyzer",
     category: "systems",
   },
 ]
