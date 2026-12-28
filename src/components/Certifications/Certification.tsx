@@ -159,7 +159,7 @@ const CertificationsSection = () => {
             </button>
 
             {/* 3D Card Stack */}
-            <div className="relative h-[500px] md:h-[550px]" style={{ perspective: '1500px' }}>
+            <div className="relative h-[620px] md:h-[720px]" style={{ perspective: '1500px' }}>
               {filteredCerts.map((cert, index) => {
                 const isActive = index === activeIndex
                 const offset = index - activeIndex
@@ -200,13 +200,13 @@ const CertificationsSection = () => {
                       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/50 to-transparent" />
                       
                       {/* Image Section */}
-                      <div className="relative aspect-[16/10] overflow-hidden">
+                      <div className="relative aspect-[792/612] overflow-hidden bg-white">
                         <img
                           src={cert.imageUrl}
                           alt={cert.title}
-                          className="h-full w-full object-cover"
+                          className="h-full w-full object-contain"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent" />
+                        <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/35 to-transparent" />
                         
                         {/* Type Badge */}
                         <div className={`absolute left-4 top-4 flex items-center gap-2 rounded-full bg-gradient-to-r ${typeGradients[cert.type]} px-4 py-2 text-xs font-bold text-white shadow-xl`}>

@@ -25,7 +25,7 @@ export const experiences: ExperienceItem[] = [
     id: 2,
     title: "Data Science Intern",
     company: "10Pearls",
-    period: "July 2025 - September 2025",
+    period: "July 2025 - August 2025",
     description:
       "Engineered and deployed a production-ready MLOps pipeline for 72-hour AQI forecasting in Lahore, an autoregressive XGBoost model (R² ≈ 0.91) served through a Flask API, with automated daily retraining on GitHub Actions, Hopsworks as feature store and model registry, and a Streamlit dashboard for live predictions.",
     technologies: ["Python", "XGBoost", "Flask", "Hopsworks", "GitHub Actions", "Streamlit"],
