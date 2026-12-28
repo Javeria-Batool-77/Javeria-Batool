@@ -52,7 +52,7 @@ const HeroSection = () => {
 
             {/* CTA buttons */}
             <div className="flex flex-col sm:flex-row items-start gap-4 animate-fade-up-delay-2">
-              <Button onClick={()=> router.push('/projects')}>
+              <Button className="btn-sweep" onClick={()=> router.push('/projects')}>
                 View Projects
                 <ArrowRight className="w-5 h-5" />
               </Button>
@@ -72,10 +72,13 @@ const HeroSection = () => {
             <div className="relative">
               {/* Glow behind image */}
               <div className="absolute inset-0 bg-primary/20 blur-[80px] rounded-full transform scale-90" />
+              {/* Slowly rotating teal ring */}
+              <div className="absolute -inset-3 rounded-[2rem] opacity-70 blur-md animate-spin-slow"
+                style={{ background: 'conic-gradient(from 0deg, transparent 0%, hsl(173 72% 48%) 25%, transparent 50%, hsl(199 89% 60%) 75%, transparent 100%)' }} />
               
               {/* Portrait container */}
               <div className="relative">
-                <div className="relative w-72 h-80 sm:w-80 sm:h-96 lg:w-[400px] lg:h-[480px] rounded-3xl overflow-hidden portrait-glow">
+                <div className="relative w-72 h-80 sm:w-80 sm:h-96 lg:w-[400px] lg:h-[480px] rounded-3xl overflow-hidden portrait-glow ring-1 ring-primary/30 bg-background">
                   <img
                     src={'/javeria.jpg'}
                     alt="Javeria Batool, AI automation and backend engineer"

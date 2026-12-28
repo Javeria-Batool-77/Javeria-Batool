@@ -104,7 +104,9 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, hsl(173 72% 55%) 0%, hsl(199 89% 60%) 100%);
+    background: linear-gradient(120deg, hsl(173 72% 55%), hsl(199 89% 62%), hsl(160 70% 55%), hsl(173 72% 55%));
+    background-size: 250% 100%;
+    animation: gradientShift 8s ease-in-out infinite;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -142,12 +144,34 @@
   @keyframes fadeUp {
     from {
       opacity: 0;
-      transform: translateY(30px);
+      filter: blur(12px);
+      transform: scale(0.96);
+      letter-spacing: 0.04em;
     }
     to {
       opacity: 1;
-      transform: translateY(0);
+      filter: blur(0);
+      transform: scale(1);
+      letter-spacing: normal;
     }
+  }
+
+  @keyframes gradientShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+
+  @keyframes spinSlow {
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes sweep {
+    from { transform: translateX(-120%) skewX(-20deg); }
+    to { transform: translateX(220%) skewX(-20deg); }
+  }
+
+  .animate-spin-slow {
+    animation: spinSlow 14s linear infinite;
   }
 
 @keyframes float {
@@ -160,7 +184,7 @@
   }
 
   .animate-float {
-    animation: float 6s ease-in-out infinite;
+    animation: float 5s cubic-bezier(0.45, 0, 0.55, 1) infinite;
   }
 
   /* Marquee animations */
@@ -188,6 +212,25 @@
 
   .animate-marquee-right {
     animation: marquee-right var(--marquee-speed, 30s) linear infinite;
+  }
+
+  .btn-sweep {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-sweep::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: 40%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+    transform: translateX(-120%) skewX(-20deg);
+    pointer-events: none;
+  }
+
+  .btn-sweep:hover::before {
+    animation: sweep 0.9s ease;
   }
 
   .perspective-1000 {

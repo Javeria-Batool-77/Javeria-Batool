@@ -53,10 +53,10 @@ const ProjectCard = ({ project, index, isEven }: ProjectCardProps) => {
       <div
         className={`relative flex-1 overflow-hidden rounded-2xl transition-all duration-700 ${
           isVisible
-            ? 'translate-x-0 opacity-100'
+            ? 'opacity-100 [clip-path:inset(0_0_0_0_round_1rem)] scale-100'
             : isEven
-            ? 'translate-x-20 opacity-0'
-            : '-translate-x-20 opacity-0'
+            ? 'opacity-0 [clip-path:inset(0_0_0_100%_round_1rem)] scale-95'
+            : 'opacity-0 [clip-path:inset(0_100%_0_0_round_1rem)] scale-95'
         }`}
         style={{ transitionDelay: `${index * 100}ms` }}
       >

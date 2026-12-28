@@ -17,10 +17,10 @@ export function AnimatedSection({ children, className = '' }: AnimatedSectionPro
   return (
     <div
       ref={ref}
-      className={`transition-all duration-1000 ${
+      className={`transition-all duration-[900ms] ease-out ${
         isInView
-          ? 'opacity-100 translate-y-0'
-          : 'opacity-0 translate-y-10'
+          ? 'opacity-100 blur-0 scale-100'
+          : 'opacity-0 blur-md scale-[0.97]'
       } ${className}`}
     >
       {children}
