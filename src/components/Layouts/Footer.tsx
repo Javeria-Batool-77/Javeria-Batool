@@ -97,7 +97,7 @@ const FooterSection = () => {
                 <span className="text-primary">Anonymously</span>
               </h2>
               <p className="text-muted-foreground mb-8 leading-relaxed">
-                Your thoughts, unfiltered and untraced. Share what&apos;s on your mind — 
+                Your thoughts, unfiltered and untraced. Share what&apos;s on your mind:
                 feedback, appreciation, or just a random thought.
               </p>
 

@@ -122,7 +122,7 @@ const AboutSection = () => {
                   </div>
                   <p className="text-muted-foreground leading-relaxed">
                     I spent four years leading accounting operations across three territories and
-                    150+ dealer accounts at White Horse Paints — while completing a full-time Computer
+                    150+ dealer accounts at White Horse Paints, while completing a full-time Computer
                     Science degree at GCU Lahore on a fully funded scholarship. Digitizing paper
                     workflows there showed me what good software can do, and I pivoted into AI/ML
                     engineering.
@@ -137,9 +137,9 @@ const AboutSection = () => {
                     <h3 className="text-lg font-semibold text-foreground">The Mission</h3>
                   </div>
                   <p className="text-muted-foreground leading-relaxed">
-                    At Devsinc, I build agentic AI systems for healthcare access — browser and desktop
+                    At Devsinc, I build agentic AI systems for healthcare access, browser and desktop
                     computer-use agents, vision-assisted recovery, and workflow orchestration with
-                    FastAPI and Temporal — designed to survive real-world production edge cases.
+                    FastAPI and Temporal, designed to survive real-world production edge cases.
                   </p>
                 </div>
 

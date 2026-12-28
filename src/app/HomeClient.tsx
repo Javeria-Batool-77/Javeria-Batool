@@ -14,7 +14,7 @@ import ResumeCTA from '@/components/Resume/ResumeCTA'
 
 /**
  * Client boundary for the landing page. Kept separate from `page.tsx` so the route
- * can stay a server component and export real `metadata` — `next/head` is a no-op
+ * can stay a server component and export real `metadata`, `next/head` is a no-op
  * in the App Router, so metadata cannot live inside a client component.
  */
 export default function HomeClient() {

@@ -9,7 +9,7 @@ export const SITE_URL = (
 ).replace(/\/+$/, '')
 
 export const SITE_NAME = 'Javeria Batool'
-export const SITE_TITLE = 'Javeria Batool — AI Automation & Backend Engineer'
+export const SITE_TITLE = 'Javeria Batool: AI Automation & Backend Engineer'
 export const SITE_ROLE = 'AI Automation & Backend Engineer'
 
 export const SITE_DESCRIPTION =
@@ -40,7 +40,7 @@ export const SITE_LOCATION = 'Lahore, Pakistan'
 
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/javeria-batool-80864728b'
 
-/** Profiles used for `sameAs` in JSON-LD — helps search engines build an entity graph. */
+/** Profiles used for `sameAs` in JSON-LD, helps search engines build an entity graph. */
 export const SOCIAL_PROFILES = [
   'https://github.com/Javeria-Batool-77',
   LINKEDIN_URL,

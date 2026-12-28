@@ -1,4 +1,4 @@
-# Javeria Batool — Portfolio
+# Javeria Batool: Portfolio
 
 Personal portfolio of Javeria Batool, an AI Automation & Backend Engineer in Lahore, Pakistan, building LLM agents, computer-use automation and resilient workflow systems for healthcare.
 

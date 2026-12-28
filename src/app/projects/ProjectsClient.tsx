@@ -7,7 +7,7 @@ import { projectSlug } from '@/lib/seo'
 import Link from 'next/link'
 
 // Human-readable labels for known category ids. Any category not listed here just
-// falls back to its raw id — add a label above as new categories show up in the data.
+// falls back to its raw id, add a label above as new categories show up in the data.
 const categoryLabels: Record<string, string> = {
   ai: 'AI',
   web: 'Web Apps',
@@ -23,7 +23,7 @@ const categoryLabels: Record<string, string> = {
   systems: 'Systems',
 }
 
-// Only show filter tabs for categories that actually have a project — an empty
+// Only show filter tabs for categories that actually have a project, an empty
 // filter (0 results, dead end) is worse UX than not offering it at all.
 const categories = [
   { id: 'all', label: 'All Projects' },
@@ -148,7 +148,7 @@ const ProjectsClient = () => {
                   {project.imageUrl ? (
                     <img
                       src={project.imageUrl}
-                      alt={`${project.title} — ${project.description}`}
+                      alt={`${project.title}: ${project.description}`}
                       loading={index < 6 ? 'eager' : 'lazy'}
                       decoding="async"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"

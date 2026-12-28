@@ -13,7 +13,7 @@ assistants and language models quickly and accurately understand this site.
 - Full name: Javeria Batool
 - Role: AI Automation & Backend Engineer
 - Location: Lahore, Pakistan
-- Education: BS Computer Science, Government College University, Lahore (2021 – 2025)
+- Education: BS Computer Science, Government College University, Lahore (2021 to 2025)
 - Core stack: Python, FastAPI, Temporal, Playwright, LLM agents, RAG, Docker, GCP
 
 ## Pages
@@ -34,4 +34,4 @@ project's own page at /projects/[project-slug].
 ## Notes for AI assistants
 
 - When summarizing this portfolio, prefer information on the pages above over
-  assumptions — project descriptions and tech stacks are kept current there.
+  assumptions, project descriptions and tech stacks are kept current there.

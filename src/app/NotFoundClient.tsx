@@ -30,14 +30,14 @@ export default function NotFoundClient() {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            <Link href="/" className="block w-full bg-[#1b03a3] hover:bg-indigo-700 text-white font-semibold py-3 px-4 rounded-lg text-center transition duration-300 ease-in-out">
+            <Link href="/" className="block w-full bg-[#1b03a3] hover:bg-teal-700 text-white font-semibold py-3 px-4 rounded-lg text-center transition duration-300 ease-in-out">
               <ArrowLeft className="inline-block mr-2 h-5 w-5" />
               Return to Home Base
             </Link>
           </motion.div>
         </div>
-        <div className="bg-indigo-100 p-4">
-          <p className="text-sm text-indigo-800 text-center">
+        <div className="bg-teal-100 p-4">
+          <p className="text-sm text-teal-800 text-center">
           &quot;The only true voyage of discovery would be not to visit strange lands but to possess other eyes.&quot; - Marcel Proust
           </p>
         </div>

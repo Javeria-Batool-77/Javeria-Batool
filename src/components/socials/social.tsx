@@ -68,7 +68,7 @@ const SocialBeamSection = () => {
             Let&apos;s <span className="text-primary">Connect</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto">
-            Reach out through any of these platforms — I&apos;m always excited to connect!
+            Reach out through any of these platforms, I&apos;m always excited to connect!
           </p>
         </div>
 

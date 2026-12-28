@@ -3,7 +3,7 @@ export interface SkillCategory {
   keywords: string[]
 }
 
-// Grouped skills — not currently rendered anywhere, kept here so a future "Skills"
+// Grouped skills, not currently rendered anywhere, kept here so a future "Skills"
 // breakdown section can use it directly. Sourced from Javeria's resume.
 export const skillCategories: SkillCategory[] = [
   {
@@ -31,7 +31,7 @@ export const skillCategories: SkillCategory[] = [
 export const programmingLanguages = ["Python", "SQL", "Dart"]
 
 // Drives the scrolling tech marquee on the homepage (src/components/Skills/SkillIcon.tsx).
-// Each entry is a simple-icons slug — see https://simpleicons.org for valid names.
+// Each entry is a simple-icons slug, see https://simpleicons.org for valid names.
 export const techMarquee = [
   "python",
   "fastapi",

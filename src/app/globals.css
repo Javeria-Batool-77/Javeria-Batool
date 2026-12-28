@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -8,47 +8,47 @@
 
 @layer base {
   :root {
-    --background: 222 47% 6%;
-    --foreground: 210 40% 98%;
+    --background: 200 45% 6%;
+    --foreground: 180 30% 97%;
 
-    --card: 222 47% 8%;
-    --card-foreground: 210 40% 98%;
+    --card: 200 40% 8%;
+    --card-foreground: 180 30% 97%;
 
-    --popover: 222 47% 8%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 200 40% 8%;
+    --popover-foreground: 180 30% 97%;
 
-    --primary: 330 81% 60%;
-    --primary-foreground: 222 47% 6%;
+    --primary: 173 72% 48%;
+    --primary-foreground: 200 45% 6%;
 
-    --secondary: 222 30% 14%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 200 28% 14%;
+    --secondary-foreground: 180 30% 97%;
 
-    --muted: 222 30% 18%;
-    --muted-foreground: 215 20% 65%;
+    --muted: 200 28% 18%;
+    --muted-foreground: 195 16% 65%;
 
-    --accent: 330 81% 60%;
-    --accent-foreground: 222 47% 6%;
+    --accent: 173 72% 48%;
+    --accent-foreground: 200 45% 6%;
 
     --destructive: 0 84% 60%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 180 30% 97%;
 
-    --border: 222 30% 18%;
-    --input: 222 30% 18%;
-    --ring: 330 81% 60%;
+    --border: 200 28% 18%;
+    --input: 200 28% 18%;
+    --ring: 173 72% 48%;
 
     --radius: 0.75rem;
 
     /* Custom tokens */
-    --glow-primary: 330 81% 60%;
-    --gradient-start: 222 47% 4%;
-    --gradient-end: 222 60% 12%;
-    --text-subtle: 215 20% 55%;
+    --glow-primary: 173 72% 48%;
+    --gradient-start: 200 50% 4%;
+    --gradient-end: 190 55% 12%;
+    --text-subtle: 195 16% 55%;
     --noise-opacity: 0.03;
   }
 
   .dark {
-    --background: 222 47% 6%;
-    --foreground: 210 40% 98%;
+    --background: 200 45% 6%;
+    --foreground: 180 30% 97%;
   }
 }
 
@@ -59,6 +59,11 @@
 
   html {
     scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.02em;
   }
 
   body {
@@ -99,7 +104,7 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, hsl(var(--foreground)) 0%, hsl(var(--muted-foreground)) 100%);
+    background: linear-gradient(135deg, hsl(173 72% 55%) 0%, hsl(199 89% 60%) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

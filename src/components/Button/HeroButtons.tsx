@@ -19,11 +19,11 @@ interface FuturisticButtonProps {
   
     return (
       <Button
-        className="relative overflow-hidden bg-transparent border border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white transition-all duration-300"
+        className="relative overflow-hidden bg-transparent border border-teal-500 text-teal-500 hover:bg-teal-500 hover:text-white transition-all duration-300"
         onClick={handleClick}
       >
         <motion.div
-          className="absolute inset-0 bg-blue-500"
+          className="absolute inset-0 bg-teal-500"
           initial={{ scale: 0 }}
           animate={{ scale: isExploding ? 1 : 0 }}
           transition={{ duration: 0.5 }}

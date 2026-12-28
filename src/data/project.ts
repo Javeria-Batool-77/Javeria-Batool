@@ -15,7 +15,7 @@ export interface ProjectEntry {
 // Javeria's showcased work: professional projects from her resume, followed by projects
 // built independently and at university. To add a screenshot, drop the image in
 // public/projects/ and set `imageUrl: "/projects/your-file.png"` on that entry. Projects
-// without an image show a neutral placeholder. `githubUrl` / `deployedUrl` are optional —
+// without an image show a neutral placeholder. `githubUrl` / `deployedUrl` are optional.
 // the Devsinc projects are proprietary, so they have no public repo.
 export const projects: ProjectEntry[] = [
   {
@@ -48,7 +48,7 @@ export const projects: ProjectEntry[] = [
   {
     title: "Shared Observability Platform",
     description:
-      "Unified Python observability package — tracing, metrics, logging and PHI-safe error tracking — across AI services",
+      "Unified Python observability package for tracing, metrics, logging and PHI-safe error tracking across AI services",
     fullDescription:
       "A unified Python observability package integrating OpenTelemetry tracing, metrics, structured logging, and Sentry across multiple AI services with per-signal kill switches. It includes PHI-safe Sentry scrubbing that redacts names, MRNs, dates of birth, and SSNs, HTTP metric cardinality controls using route-template allow-lists, request tagging for tenant, request ID, and user, and graceful shutdown for Temporal workers. Unified Grafana dashboards bring metrics, logs, and traces together, and the package is integrated across 9 Helm-deployed services with 70+ automated CI tests.",
     techStack: ["Python", "OpenTelemetry", "Sentry", "Grafana", "Helm", "Temporal"],
@@ -67,15 +67,15 @@ export const projects: ProjectEntry[] = [
   {
     title: "YouTube Transcript RAG Chatbot",
     description:
-      "Chat with any YouTube video — answers grounded only in the transcript, with timestamped sources you can jump to",
+      "Chat with any YouTube video, answers grounded only in the transcript, with timestamped sources you can jump to",
     fullDescription:
-      "A RAG chatbot that downloads a YouTube video's captions, chunks and embeds them with Gemini embeddings into a FAISS index, and answers questions using only what was said in the video — replying \"I don't know based on the video\" when the transcript doesn't cover it. Every answer cites the transcript passages it used, each linking to that exact moment in the video. It supports conversation memory, one-click summaries, many YouTube link formats, a caption-language picker, transcript and chat downloads, adjustable retrieval depth, and a per-video token and cost estimate, all in a Streamlit interface.",
+      "A RAG chatbot that downloads a YouTube video's captions, chunks and embeds them with Gemini embeddings into a FAISS index, and answers questions using only what was said in the video, replying \"I don't know based on the video\" when the transcript doesn't cover it. Every answer cites the transcript passages it used, each linking to that exact moment in the video. It supports conversation memory, one-click summaries, many YouTube link formats, a caption-language picker, transcript and chat downloads, adjustable retrieval depth, and a per-video token and cost estimate, all in a Streamlit interface.",
     techStack: ["Python", "Streamlit", "Gemini", "FAISS", "RAG", "LangChain"],
     githubUrl: "https://github.com/Javeria-Batool-77/youtube_transcript_chatbot",
     category: "ai",
   },
   {
-    title: "Upcomes TV — IPTV Streaming App",
+    title: "Upcomes TV: IPTV Streaming App",
     description:
       "Final year project: a branded IPTV app with live TV, movies, series, subscriptions and recommendations, built for a UK client",
     fullDescription:
@@ -86,7 +86,7 @@ export const projects: ProjectEntry[] = [
     category: "mobile",
   },
   {
-    title: "Chatty — Real-Time Chat App",
+    title: "Chatty: Real-Time Chat App",
     description:
       "Flutter and Firebase messaging app with Google sign-in, photo sharing, read receipts and online status",
     fullDescription:
@@ -110,7 +110,7 @@ export const projects: ProjectEntry[] = [
     description:
       "Python NLP tool that stems word lists in English, Spanish, French and German",
     fullDescription:
-      "A small Python NLP tool that reduces words to their root form — for example running to run — in English, Spanish, French and German, using NLTK's Porter stemmer for English and Snowball stemmers for the other languages. It runs from an interactive language menu or from the command line with custom input and output files, and has a pytest suite.",
+      "A small Python NLP tool that reduces words to their root form, for example running to run, in English, Spanish, French and German, using NLTK's Porter stemmer for English and Snowball stemmers for the other languages. It runs from an interactive language menu or from the command line with custom input and output files, and has a pytest suite.",
     techStack: ["Python", "NLTK", "NLP", "pytest"],
     githubUrl: "https://github.com/Javeria-Batool-77/porter_stemmer",
     category: "nlp",

@@ -5,10 +5,10 @@ import { breadcrumbSchema, projectListSchema } from '@/lib/jsonld'
 import { projects } from '@/data/project'
 import { SITE_NAME, OG_LOCALE, TWITTER_CARD_DEFAULT } from '@/lib/seo'
 
-const description = `Browse ${projects.length}+ projects by ${SITE_NAME} — agentic AI, automation and backend systems. Each with the stack and a full write-up.`
+const description = `Browse ${projects.length}+ projects by ${SITE_NAME}, agentic AI, automation and backend systems. Each with the stack and a full write-up.`
 
 export const metadata: Metadata = {
-  title: 'Projects — Full-Stack Web Development Work',
+  title: 'Projects: Full-Stack Web Development Work',
   description,
   keywords: [
     `${SITE_NAME} projects`,
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `Projects | ${SITE_NAME}`,
     description:
-      'A complete collection of my work — agentic AI, automation and backend systems.',
+      'A complete collection of my work, agentic AI, automation and backend systems.',
     type: 'website',
     url: '/projects',
     siteName: SITE_NAME,
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: TWITTER_CARD_DEFAULT,
     title: `Projects | ${SITE_NAME}`,
     description:
-      'A complete collection of my work — agentic AI, automation and backend systems.',
+      'A complete collection of my work, agentic AI, automation and backend systems.',
   },
 }
 

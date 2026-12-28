@@ -39,14 +39,14 @@ const HeroSection = () => {
               <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.1] tracking-tight animate-fade-up-delay">
                 {/* Name is in the h1 for search relevance and screen readers, without
                     changing the visual composition. */}
-                <span className="sr-only">Javeria Batool — </span>
+                <span className="sr-only">Javeria Batool, </span>
                 <span className="text-foreground">Building</span>
                 <br />
                 <span className="text-gradient">Agentic AI Systems</span>
               </h1>
 
               <p className="text-lg text-muted-foreground max-w-md leading-relaxed animate-fade-up-delay-2">
-                I design LLM agents, browser and desktop automation, and resilient backend workflows with Python, FastAPI and Temporal — bringing AI into healthcare operations where reliability really matters.
+                I design LLM agents, browser and desktop automation, and resilient backend workflows with Python, FastAPI and Temporal, bringing AI into healthcare operations where reliability really matters.
               </p>
             </div>
 

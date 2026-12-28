@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   const description = truncate(project.fullDescription || project.description, 158)
 
   return {
-    title: `${project.title} — ${project.category === 'ai' ? 'AI Project' : 'Project'}`,
+    title: `${project.title}: ${project.category === 'ai' ? 'AI Project' : 'Project'}`,
     description,
     keywords: [
       project.title,
@@ -68,7 +68,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
         ? [
             {
               url: project.imageUrl,
-              alt: `${project.title} — ${project.description}`,
+              alt: `${project.title}: ${project.description}`,
             },
           ]
         : undefined,
@@ -131,7 +131,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           {currentProject.imageUrl ? (
             <img
               src={currentProject.imageUrl}
-              alt={`Screenshot of ${currentProject.title} — ${currentProject.description}`}
+              alt={`Screenshot of ${currentProject.title}: ${currentProject.description}`}
               width={1200}
               height={675}
               fetchPriority="high"

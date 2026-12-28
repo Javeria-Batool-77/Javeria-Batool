@@ -8,7 +8,7 @@ export interface ExperienceItem {
   logo: string
 }
 
-// `logo` is optional in practice — leave it as "" and the card shows a neutral building icon.
+// `logo` is optional in practice, leave it as "" and the card shows a neutral building icon.
 // To add one, drop the image in public/experience/ and set e.g. "/experience/devsinc.png".
 export const experiences: ExperienceItem[] = [
   {
@@ -27,7 +27,7 @@ export const experiences: ExperienceItem[] = [
     company: "10Pearls",
     period: "July 2025 - September 2025",
     description:
-      "Engineered and deployed a production-ready MLOps pipeline for 72-hour AQI forecasting in Lahore — an autoregressive XGBoost model (R² ≈ 0.91) served through a Flask API, with automated daily retraining on GitHub Actions, Hopsworks as feature store and model registry, and a Streamlit dashboard for live predictions.",
+      "Engineered and deployed a production-ready MLOps pipeline for 72-hour AQI forecasting in Lahore, an autoregressive XGBoost model (R² ≈ 0.91) served through a Flask API, with automated daily retraining on GitHub Actions, Hopsworks as feature store and model registry, and a Streamlit dashboard for live predictions.",
     technologies: ["Python", "XGBoost", "Flask", "Hopsworks", "GitHub Actions", "Streamlit"],
     logo: "/experience/10pearls.jpg",
   },

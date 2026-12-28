@@ -7,7 +7,7 @@ const SITE_INITIALS = SITE_NAME.split(' ')
   .join('')
   .toUpperCase()
 
-/** Shared dimensions — 1200x630 is the aspect ratio every major social platform crops to. */
+/** Shared dimensions, 1200x630 is the aspect ratio every major social platform crops to. */
 export const OG_SIZE = { width: 1200, height: 630 }
 export const OG_CONTENT_TYPE = 'image/png'
 
@@ -37,7 +37,7 @@ export function renderOgImage({ eyebrow, title, description, tags }: OgOptions) 
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: '#050505',
+          background: '#04100f',
           padding: '72px',
           position: 'relative',
         }}
@@ -51,7 +51,7 @@ export function renderOgImage({ eyebrow, title, description, tags }: OgOptions) 
             width: 700,
             height: 700,
             borderRadius: '50%',
-            background: 'radial-gradient(circle, rgba(236,72,153,0.34) 0%, rgba(5,5,5,0) 70%)',
+            background: 'radial-gradient(circle, rgba(45,212,191,0.34) 0%, rgba(4,16,15,0) 70%)',
           }}
         />
         <div
@@ -62,7 +62,7 @@ export function renderOgImage({ eyebrow, title, description, tags }: OgOptions) 
             width: 640,
             height: 640,
             borderRadius: '50%',
-            background: 'radial-gradient(circle, rgba(244,114,182,0.22) 0%, rgba(5,5,5,0) 70%)',
+            background: 'radial-gradient(circle, rgba(94,234,212,0.22) 0%, rgba(4,16,15,0) 70%)',
           }}
         />
 
@@ -76,8 +76,8 @@ export function renderOgImage({ eyebrow, title, description, tags }: OgOptions) 
               width: 56,
               height: 56,
               borderRadius: 16,
-              background: 'linear-gradient(135deg, #ec4899 0%, #f472b6 100%)',
-              color: '#050505',
+              background: 'linear-gradient(135deg, #2dd4bf 0%, #5eead4 100%)',
+              color: '#04100f',
               fontSize: 28,
               fontWeight: 700,
             }}
@@ -97,7 +97,7 @@ export function renderOgImage({ eyebrow, title, description, tags }: OgOptions) 
           {eyebrow ? (
             <span
               style={{
-                color: '#f472b6',
+                color: '#5eead4',
                 fontSize: 20,
                 fontWeight: 600,
                 letterSpacing: 4,
@@ -144,8 +144,8 @@ export function renderOgImage({ eyebrow, title, description, tags }: OgOptions) 
                   display: 'flex',
                   padding: '10px 20px',
                   borderRadius: 999,
-                  border: '1px solid rgba(244,114,182,0.35)',
-                  background: 'rgba(236,72,153,0.12)',
+                  border: '1px solid rgba(94,234,212,0.35)',
+                  background: 'rgba(45,212,191,0.12)',
                   color: '#fbcfe8',
                   fontSize: 20,
                 }}

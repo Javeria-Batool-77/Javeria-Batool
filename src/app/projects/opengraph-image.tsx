@@ -10,7 +10,7 @@ export default function Image() {
     eyebrow: 'Portfolio',
     title: `${projects.length}+ Projects`,
     description:
-      'Agentic AI, automation and backend systems — the complete collection.',
+      'Agentic AI, automation and backend systems, the complete collection.',
     tags: ['Node.js', 'React', 'MongoDB', 'Full Stack'],
   })
 }

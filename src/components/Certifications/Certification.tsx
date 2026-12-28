@@ -61,7 +61,7 @@ const CertificationsSection = () => {
   const goNext = () => setActiveIndex((prev) => (prev + 1) % filteredCerts.length)
   const goPrev = () => setActiveIndex((prev) => (prev - 1 + filteredCerts.length) % filteredCerts.length)
 
-  // No certifications yet — hide the whole section rather than showing an empty
+  // No certifications yet, hide the whole section rather than showing an empty
   // carousel. Add entries to src/data/certificates.ts and this renders automatically.
   if (certificates.length === 0) return null
 

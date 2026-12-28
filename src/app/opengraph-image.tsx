@@ -1,6 +1,6 @@
 import { renderOgImage, OG_SIZE, OG_CONTENT_TYPE } from '@/lib/og'
 
-export const alt = 'Javeria Batool — AI Automation & Backend Engineer'
+export const alt = 'Javeria Batool: AI Automation & Backend Engineer'
 export const size = OG_SIZE
 export const contentType = OG_CONTENT_TYPE
 

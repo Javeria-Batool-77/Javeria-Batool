@@ -6,7 +6,7 @@ export interface Project {
   title: string
   description: string
   fullDescription: string
-  // Optional until a real screenshot is added — see the comment in src/data/project.ts.
+  // Optional until a real screenshot is added, see the comment in src/data/project.ts.
   imageUrl?: string
   techStack: string[]
   githubUrl?: string

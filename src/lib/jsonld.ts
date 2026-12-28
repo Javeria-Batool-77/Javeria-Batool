@@ -84,7 +84,7 @@ export function profilePageSchema() {
     '@type': 'ProfilePage',
     '@id': `${SITE_URL}/#profilepage`,
     url: SITE_URL,
-    name: `${SITE_NAME} — ${SITE_ROLE}`,
+    name: `${SITE_NAME}: ${SITE_ROLE}`,
     description: SITE_DESCRIPTION,
     isPartOf: { '@id': SITE_ID },
     about: { '@id': PERSON_ID },

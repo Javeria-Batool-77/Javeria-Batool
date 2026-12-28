@@ -155,12 +155,12 @@ const DeveloperSection = () => {
                             c === 0
                               ? 'bg-white/[0.06]'
                               : c <= 2
-                              ? 'bg-pink-500/30'
+                              ? 'bg-teal-400/30'
                               : c <= 5
-                              ? 'bg-pink-500/55'
+                              ? 'bg-teal-400/55'
                               : c <= 9
-                              ? 'bg-pink-500/80'
-                              : 'bg-pink-500'
+                              ? 'bg-teal-400/80'
+                              : 'bg-teal-400'
                           return (
                             <div
                               key={day.date}
@@ -225,7 +225,7 @@ const DeveloperSection = () => {
             <p className="text-xl font-medium text-foreground italic">
               &quot;The only way to learn a new programming language is by writing programs in it.&quot;
             </p>
-            <p className="mt-3 text-muted-foreground">— Dennis Ritchie</p>
+            <p className="mt-3 text-muted-foreground">Dennis Ritchie</p>
           </div>
         </div>
       </div>

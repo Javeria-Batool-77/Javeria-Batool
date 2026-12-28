@@ -2,7 +2,7 @@ import {  useRef } from 'react'
 import { Code2 } from 'lucide-react'
 import { techMarquee } from '@/data/skills'
 
-// Split the tech list (src/data/skills.ts) into even rows for the marquee — uneven
+// Split the tech list (src/data/skills.ts) into even rows for the marquee, uneven
 // rows (e.g. one row with fewer icons than the others) read as off-center once the
 // row is short enough that its looped content doesn't fill the row's width.
 const ROW_COUNT = 2
